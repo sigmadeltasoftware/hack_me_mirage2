@@ -1,0 +1,632 @@
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "total": 8,
+    "limit": 1000,
+    "page": 1,
+    "nativeBalance": {
+      "lamports": 1500000000,
+      "price_per_sol": 70.0,
+      "total_price": 105.0
+    },
+    "items": [
+      {
+        "interface": "FungibleToken",
+        "id": "JitoSoL1111111111111111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "Jito Staked SOL",
+            "symbol": "JitoSOL"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "symbol": "JitoSOL",
+          "balance": 35688813508,
+          "decimals": 9,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "price_info": {
+            "price_per_token": 56.47943,
+            "currency": "USDC",
+            "total_price": 2015.6838854339217
+          }
+        }
+      },
+      {
+        "interface": "FungibleAsset",
+        "id": "PricePerTokenOnly11111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "Price Per Token Only",
+            "symbol": "PPT"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "symbol": "PPT",
+          "balance": 2500000,
+          "decimals": 6,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "price_info": {
+            "price_per_token": 2.0,
+            "currency": "USDC"
+          }
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "NoPrice111111111111111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "No Price Token",
+            "symbol": "NOPE"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "symbol": "NOPE",
+          "balance": 123450000,
+          "decimals": 4,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "ZeroBalance11111111111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "Zero Balance",
+            "symbol": "ZERO"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "symbol": "ZERO",
+          "balance": 0,
+          "decimals": 6,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "price_info": {
+            "price_per_token": 1.0,
+            "currency": "USDC",
+            "total_price": 0.0
+          }
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "NoTokenInfo11111111111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "No Token Info",
+            "symbol": "GONE"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "NoDecimals11111111111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "No Decimals",
+            "symbol": "NODEC"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "symbol": "NODEC",
+          "balance": 42,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "MetaSymMissing1111111111111111111111111111",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "Token Info Symbol"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "symbol": "TISYM",
+          "balance": 1000,
+          "decimals": 0,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      },
+      {
+        "interface": "V1_NFT",
+        "id": "Hf3aNymnLyAb6bbFfmhadGfNLdwYrUX8Y1ocfRcWsAs4",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://6umzhrga54klmc4zfkboc4caxgw3mek6k6iigbvugs7zxuvdsreq.arweave.net/9RmTxMDvFLYLmSqC4XBAua22EV5XkIMGtDS_m9KjlEk",
+          "files": [
+            {
+              "uri": "https://ubetgbqacze6akh576lnfgg5gp4enqnnr7cwyzlhbfct2xf5athq.arweave.net/oEkzBgAWSeAo_f-W0pjdM_hGwa2PxWxlZwlFPVy9BM8",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ubetgbqacze6akh576lnfgg5gp4enqnnr7cwyzlhbfct2xf5athq.arweave.net/oEkzBgAWSeAo_f-W0pjdM_hGwa2PxWxlZwlFPVy9BM8",
+              "mime": "image/jpg"
+            }
+          ],
+          "metadata": {
+            "attributes": [
+              {
+                "value": "Jupiter Space Catdets",
+                "trait_type": "Issued by"
+              },
+              {
+                "value": "#3/51",
+                "trait_type": "Metaplex Edition"
+              },
+              {
+                "value": "Yes",
+                "trait_type": "Verified"
+              },
+              {
+                "value": "jupidrop.space",
+                "trait_type": "URL"
+              }
+            ],
+            "description": "",
+            "json_name": "$JUP Space Catdets 2024",
+            "name": "Jupiter Space Catdets 2024",
+            "symbol": "JSC",
+            "token_standard": "NonFungible"
+          },
+          "links": {
+            "external_url": "https://jupidrop.space/",
+            "image": "https://ubetgbqacze6akh576lnfgg5gp4enqnnr7cwyzlhbfct2xf5athq.arweave.net/oEkzBgAWSeAo_f-W0pjdM_hGwa2PxWxlZwlFPVy9BM8"
+          },
+          "category": "GET FREE 1200 $JUP"
+        },
+        "authorities": [
+          {
+            "address": "Cz9sn2KkGxQauRNBEYGn1gBXJSoe3sMPFSkztpwNEsQw",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": true,
+          "data_hash": "EmkRvWr47f7r4ALHRZmAQmAzGcG2m1DMwx3RhWJe7dDk",
+          "creator_hash": "rUPbUxqvXeLoxTZcdCUbegsrd3YCHrZqLNcz3it5Aex",
+          "asset_hash": "BDxNScQofL9DjeFrWMQBbETdpGDRiMxncxZoux74mZoV",
+          "tree": "6Z3Ndk5vkVHWN3C3oYz4WUAthrE4ryuHieewq1souH2s",
+          "seq": 3508,
+          "leaf_id": 3505
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.05,
+          "basis_points": 500,
+          "primary_sale_happened": true,
+          "locked": false
+        },
+        "creators": [
+          {
+            "address": "7igbU6EsyjtqryUispbReSnbkZVXTDskQmsFPyh38u6E",
+            "share": 100,
+            "verified": false
+          }
+        ],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "single",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": {
+          "print_max_supply": 0,
+          "print_current_supply": 0,
+          "edition_nonce": null
+        },
+        "mutable": true,
+        "burnt": false,
+        "token_info": {
+          "symbol": "NFT",
+          "balance": 1,
+          "decimals": 0,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      }
+    ]
+  },
+  "id": "home"
+}

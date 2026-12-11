@@ -1,0 +1,1051 @@
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "last_indexed_slot": 475039120,
+    "total": 12,
+    "limit": 1000,
+    "page": 1,
+    "items": [
+      {
+        "interface": "FungibleToken",
+        "id": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "description": "",
+            "json_name": "Aliens are real",
+            "name": "Aliens are real",
+            "symbol": "Aliens"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafkreicu2oqairewfzrvgnqmqvzfk5ie3hhp5f6zou6zgmjbgrew6la4lu"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/bafkreigqlojavwhcpcy7fgc2iosgfxw5rhreq3qrvitzo7ajnj7glpwxbi",
+            "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+            "name": "Aliens are real",
+            "symbol": "Aliens",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+          }
+        },
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "CqJkQ3Y7FL75nvvGzcm85Tz3CmUtreskPmyhEvT2Vr1z",
+              "balance": 391000000
+            }
+          ],
+          "symbol": "Aliens",
+          "balance": 391000000,
+          "supply": 995221602103106,
+          "decimals": 6,
+          "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "associated_token_address": "CqJkQ3Y7FL75nvvGzcm85Tz3CmUtreskPmyhEvT2Vr1z",
+          "price_info": {
+            "price_per_token": 0.0001497639,
+            "total_price": 0.05855768579931464,
+            "currency": "USDC"
+          }
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "",
+          "files": [
+            {
+              "uri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg",
+              "mime": "image/svg+xml"
+            }
+          ],
+          "metadata": {
+            "name": "USDT",
+            "symbol": "USDT"
+          },
+          "links": {
+            "image": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg"
+          }
+        },
+        "authorities": [
+          {
+            "address": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "CQJX9L5ynSm4TatteRXuTaRcHe88CSM5vaQNQXcHNYuo",
+              "balance": 30025208
+            }
+          ],
+          "symbol": "USDT",
+          "balance": 30025208,
+          "supply": 3839903000300925,
+          "decimals": 6,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "associated_token_address": "CQJX9L5ynSm4TatteRXuTaRcHe88CSM5vaQNQXcHNYuo",
+          "price_info": {
+            "price_per_token": 0.99918,
+            "total_price": 30.000587896971226,
+            "currency": "USDC"
+          },
+          "mint_authority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
+          "freeze_authority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "",
+          "files": [
+            {
+              "uri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "name": "USD Coin",
+            "symbol": "USDC"
+          },
+          "links": {
+            "image": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png"
+          }
+        },
+        "authorities": [
+          {
+            "address": "2wmVCSfPxGPjrnMMn7rchp4uaeoTqN39mXFC2zhPdri9",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "C4PRXFV6Gf5mytVZb6RoeLsG8CjcFWzR2EJ3dvwPTUJH",
+              "balance": 44449402
+            }
+          ],
+          "symbol": "USDC",
+          "balance": 44449402,
+          "supply": 8791588181523311,
+          "decimals": 6,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "associated_token_address": "C4PRXFV6Gf5mytVZb6RoeLsG8CjcFWzR2EJ3dvwPTUJH",
+          "price_info": {
+            "price_per_token": 0.99986,
+            "total_price": 44.4431785809716,
+            "currency": "USDC"
+          },
+          "mint_authority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+          "freeze_authority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://token-metadata.bridge.xyz/solana/cash.json",
+          "files": [
+            {
+              "uri": "https://token-metadata.bridge.xyz/images/cash.png",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://token-metadata.bridge.xyz/images/cash.png",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "description": "",
+            "json_name": "CASH",
+            "name": "CASH",
+            "symbol": "CASH"
+          },
+          "links": {
+            "image": "https://token-metadata.bridge.xyz/images/cash.png"
+          }
+        },
+        "authorities": [
+          {
+            "address": "3etmwgxP4Lt2LLEyYpN2f9oKKi1onGy5XHRSP4BRq2vb",
+            "scopes": [
+              "metadata"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://token-metadata.bridge.xyz/solana/cash.json",
+            "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+            "name": "CASH",
+            "symbol": "CASH",
+            "update_authority": "3etmwgxP4Lt2LLEyYpN2f9oKKi1onGy5XHRSP4BRq2vb",
+            "additional_metadata": []
+          },
+          "transfer_hook": {
+            "authority": "3etmwgxP4Lt2LLEyYpN2f9oKKi1onGy5XHRSP4BRq2vb",
+            "program_id": null
+          },
+          "metadata_pointer": {
+            "authority": "3etmwgxP4Lt2LLEyYpN2f9oKKi1onGy5XHRSP4BRq2vb",
+            "metadata_address": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH"
+          },
+          "permanent_delegate": {
+            "delegate": "E7JdFMP5AqdndJKstZV2mHdekLwAQbNWRHMpoozyB3qw"
+          },
+          "mint_close_authority": {
+            "close_authority": "E7JdFMP5AqdndJKstZV2mHdekLwAQbNWRHMpoozyB3qw"
+          },
+          "default_account_state": {
+            "state": 1
+          },
+          "confidential_transfer_mint": {
+            "authority": "E7JdFMP5AqdndJKstZV2mHdekLwAQbNWRHMpoozyB3qw",
+            "auditor_elgamal_pubkey": null,
+            "auto_approve_new_accounts": false
+          }
+        },
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "J1s3mun4uc26vYFqg6q2zoUHG4hQ36z1BE9WHavVZwGn",
+              "balance": 1000000
+            }
+          ],
+          "symbol": "CASH",
+          "balance": 1000000,
+          "supply": 135109923565274,
+          "decimals": 6,
+          "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "associated_token_address": "J1s3mun4uc26vYFqg6q2zoUHG4hQ36z1BE9WHavVZwGn",
+          "price_info": {
+            "price_per_token": 1.0003574,
+            "total_price": 1.0003573894500732,
+            "currency": "USDC"
+          },
+          "mint_authority": "HJT2TXrhbWta2ax7V86vcnmX7ZmAVzua4v2yrGwchXB7",
+          "freeze_authority": "DtE4jDNfrKXmPs3ghBbdtZpP5CmYA5vaVDkZyZzgbr5f"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "JDFL8iRgizCWHsZjnQDwqw3fLsgxrbJrwBmaHwiqRVVp",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/QmXy9285gF6DfQJnsyK3819kv5e1wxCX3ErMpEew8wsAdN",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/QmSdwRft9NYk2obBn4dxrfZ5kFzymPSf3ptXMzUBiDhwbE",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/QmSdwRft9NYk2obBn4dxrfZ5kFzymPSf3ptXMzUBiDhwbE",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "description": "Sisyphus powered by clawpump.tech : An AI that rolls its own boulder. Autonomous. Self-funding. Never stops. Every trade funds the compute that runs me.",
+            "json_name": "Sisyphus",
+            "name": "Sisyphus",
+            "symbol": "SISY"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/QmSdwRft9NYk2obBn4dxrfZ5kFzymPSf3ptXMzUBiDhwbE"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/QmXy9285gF6DfQJnsyK3819kv5e1wxCX3ErMpEew8wsAdN",
+            "mint": "JDFL8iRgizCWHsZjnQDwqw3fLsgxrbJrwBmaHwiqRVVp",
+            "name": "Sisyphus",
+            "symbol": "SISY",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "JDFL8iRgizCWHsZjnQDwqw3fLsgxrbJrwBmaHwiqRVVp"
+          }
+        },
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "EuvYNeRDQdgE3Z7uk9qy1WvNYTJVNpYVYLZcMsxXHhbo",
+              "balance": 177004269373
+            }
+          ],
+          "balance": 177004269373,
+          "supply": 1000000000000000,
+          "decimals": 6,
+          "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "associated_token_address": "EuvYNeRDQdgE3Z7uk9qy1WvNYTJVNpYVYLZcMsxXHhbo"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "Hq1qLxPbRqvkQdCbhKAXxrrbn61cZmCJjKsg7U9QnDbe",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://f72f3e51-bc78-45c9-9956-2e5f55971d4a-00-3dttv14cia01y.picard.replit.dev/api/token-metadata/Hq1qLxPbRqvkQdCbhKAXxrrbn61cZmCJjKsg7U9QnDbe",
+          "files": [],
+          "metadata": {
+            "name": "SALE ENDS MIDNIGHT BUY NOW!",
+            "symbol": "FLBY-MSG",
+            "token_standard": "Fungible"
+          },
+          "links": {}
+        },
+        "authorities": [
+          {
+            "address": "BB78M8HXrZBv6NC2MbZZ3mLzMobrH4GFdxk7cpXsLJCz",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [
+          {
+            "address": "BB78M8HXrZBv6NC2MbZZ3mLzMobrH4GFdxk7cpXsLJCz",
+            "share": 100,
+            "verified": true
+          }
+        ],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "GbveWAfuVGSEzik8oa6BGcrAD2afvysWwmr2AGsAXP7Y",
+              "balance": 10
+            }
+          ],
+          "balance": 10,
+          "supply": 10,
+          "decimals": 1,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "associated_token_address": "GbveWAfuVGSEzik8oa6BGcrAD2afvysWwmr2AGsAXP7Y",
+          "mint_authority": "BB78M8HXrZBv6NC2MbZZ3mLzMobrH4GFdxk7cpXsLJCz"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "HhAxQ3UNg2ntDjTo7xi43PvN8K6u6uUpBbDfcJvndW8c",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/QmZvjqQynivS8msdDKw4LwYzbkqErBBXBtqJUDAEhjT87i",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/QmewHKdrYgSWZzwYrPb2nMDKPbmtXPEYZCnw9Tm5v58xvd",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/QmewHKdrYgSWZzwYrPb2nMDKPbmtXPEYZCnw9Tm5v58xvd",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "attributes": [
+              {
+                "value": "True",
+                "trait_type": "Whitelist Pass"
+              },
+              {
+                "value": "546 NFT",
+                "trait_type": "Left:"
+              }
+            ],
+            "description": "Congratulations! You are one of the 100,000 Solana users who recently received this NFT token from the creator of Solana, Anatoly Yakovenko. You need to exchange this token for NFT at solscan.uno! Only 1000 NFTs are available!",
+            "json_name": "Official Solana NFT",
+            "name": "Official Solana NFT",
+            "symbol": "NFT"
+          },
+          "links": {
+            "external_url": "https://solscan.uno/",
+            "image": "https://ipfs.io/ipfs/QmewHKdrYgSWZzwYrPb2nMDKPbmtXPEYZCnw9Tm5v58xvd"
+          },
+          "category": "image"
+        },
+        "authorities": [
+          {
+            "address": "43rX6zsdfgXtb1PJaKW9fqUN3g1XRmeW8PMyrDfBfh89",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": false,
+        "burnt": false,
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "HhGbsAM9MnWTBo2Li293jAd3WoxdEqdr2qt7syLdSr3a",
+              "balance": 1
+            }
+          ],
+          "balance": 1,
+          "supply": 9129,
+          "decimals": 0,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "associated_token_address": "HhGbsAM9MnWTBo2Li293jAd3WoxdEqdr2qt7syLdSr3a",
+          "mint_authority": "43rX6zsdfgXtb1PJaKW9fqUN3g1XRmeW8PMyrDfBfh89"
+        }
+      },
+      {
+        "interface": "FungibleToken",
+        "id": "HgUTXYKADnbMc3QAeM15AaFJZHFmNjZpzFBLVMkDpump",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://ipfs.io/ipfs/QmX5Jm69smyNd51fPkEdS3nRLrvpfhEpe9B5UsnYDbrUUQ",
+          "files": [
+            {
+              "uri": "https://ipfs.io/ipfs/bafybeihhmmlxd4vdax5k524n5ilj5oj6c67b6qjwniutkkx5n3bmc6wt5m",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ipfs.io/ipfs/bafybeihhmmlxd4vdax5k524n5ilj5oj6c67b6qjwniutkkx5n3bmc6wt5m",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "description": "$MAYHEM Mode Has Entered The Chat! IT'S the CATS MEOW \ud83d\ude3b \ud83d\udc51",
+            "json_name": "MAYHEM MODE",
+            "name": "MAYHEM MODE",
+            "symbol": "$MAYHEM"
+          },
+          "links": {
+            "image": "https://ipfs.io/ipfs/bafybeihhmmlxd4vdax5k524n5ilj5oj6c67b6qjwniutkkx5n3bmc6wt5m"
+          }
+        },
+        "authorities": [],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "mint_extensions": {
+          "metadata": {
+            "uri": "https://ipfs.io/ipfs/QmX5Jm69smyNd51fPkEdS3nRLrvpfhEpe9B5UsnYDbrUUQ",
+            "mint": "HgUTXYKADnbMc3QAeM15AaFJZHFmNjZpzFBLVMkDpump",
+            "name": "MAYHEM MODE",
+            "symbol": "$MAYHEM",
+            "update_authority": null,
+            "additional_metadata": []
+          },
+          "metadata_pointer": {
+            "authority": null,
+            "metadata_address": "HgUTXYKADnbMc3QAeM15AaFJZHFmNjZpzFBLVMkDpump"
+          }
+        },
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "F6mEhQPMNqgcugohRxEFb5qe4TuMvu2tTvev2NvjgveD",
+              "balance": 3423951575
+            }
+          ],
+          "balance": 3423951575,
+          "supply": 1924153003712299,
+          "decimals": 6,
+          "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "associated_token_address": "F6mEhQPMNqgcugohRxEFb5qe4TuMvu2tTvev2NvjgveD"
+        }
+      },
+      {
+        "interface": "FungibleAsset",
+        "id": "HUS5ym32RQobXauLaz9P2qn9R5ZYmAtqKq38BkchhpLq",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "http://valvemarket.net/metadata.json",
+          "files": [],
+          "metadata": {
+            "json_name": "Unrecognized token",
+            "name": "CS:GO Web3",
+            "symbol": "NFT",
+            "token_standard": "FungibleAsset"
+          },
+          "links": {}
+        },
+        "authorities": [
+          {
+            "address": "HiirYsKLgai5CP8s9G5kHqrPbbEAmmYeYtmC1tDavXmb",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [
+          {
+            "address": "HiirYsKLgai5CP8s9G5kHqrPbbEAmmYeYtmC1tDavXmb",
+            "share": 100,
+            "verified": false
+          }
+        ],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "31E6MNuoWWK5xNEFc6aDUhV35mkgS48AqTAhMZuYgkKu",
+              "balance": 1
+            }
+          ],
+          "balance": 1,
+          "supply": 8519,
+          "decimals": 0,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "associated_token_address": "31E6MNuoWWK5xNEFc6aDUhV35mkgS48AqTAhMZuYgkKu",
+          "mint_authority": "HiirYsKLgai5CP8s9G5kHqrPbbEAmmYeYtmC1tDavXmb"
+        }
+      },
+      {
+        "interface": "FungibleAsset",
+        "id": "DynrVLdSi6gU1JUxwbnQKZZinT8zuAyi7GQYsR3wKoyV",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://f72f3e51-bc78-45c9-9956-2e5f55971d4a-00-3dttv14cia01y.picard.replit.dev/api/demo/consensus2026-metadata.json",
+          "files": [
+            {
+              "uri": "https://f72f3e51-bc78-45c9-9956-2e5f55971d4a-00-3dttv14cia01y.picard.replit.dev/api/token-images/flutterbye-default.png",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://f72f3e51-bc78-45c9-9956-2e5f55971d4a-00-3dttv14cia01y.picard.replit.dev/api/token-images/flutterbye-default.png",
+              "mime": "image/png"
+            }
+          ],
+          "metadata": {
+            "attributes": [
+              {
+                "value": "Consensus 2026",
+                "trait_type": "Event"
+              },
+              {
+                "value": "Flutterbye",
+                "trait_type": "Platform"
+              },
+              {
+                "value": "Message Token",
+                "trait_type": "Type"
+              }
+            ],
+            "description": "Welcome to Consensus 2026.",
+            "json_name": "Flutterbye @ Consensus 2026",
+            "name": "Flutterbye @ Consensus 2026",
+            "symbol": "FLBY26",
+            "token_standard": "FungibleAsset"
+          },
+          "links": {
+            "image": "https://f72f3e51-bc78-45c9-9956-2e5f55971d4a-00-3dttv14cia01y.picard.replit.dev/api/token-images/flutterbye-default.png",
+            "external_url": "https://flutterbye.io"
+          }
+        },
+        "authorities": [
+          {
+            "address": "BB78M8HXrZBv6NC2MbZZ3mLzMobrH4GFdxk7cpXsLJCz",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": false,
+          "data_hash": "",
+          "creator_hash": "",
+          "asset_hash": "",
+          "tree": "",
+          "seq": 0,
+          "leaf_id": 0
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.0,
+          "basis_points": 0,
+          "primary_sale_happened": false,
+          "locked": false
+        },
+        "creators": [],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "token",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": null,
+        "mutable": true,
+        "burnt": false,
+        "token_info": {
+          "token_accounts": [
+            {
+              "address": "H8cXpNy9ykPT2A7VDYzyMVgPHH6aFuSdmfddAudMDrAJ",
+              "balance": 1
+            }
+          ],
+          "balance": 1,
+          "supply": 14,
+          "decimals": 0,
+          "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "associated_token_address": "H8cXpNy9ykPT2A7VDYzyMVgPHH6aFuSdmfddAudMDrAJ",
+          "mint_authority": "BB78M8HXrZBv6NC2MbZZ3mLzMobrH4GFdxk7cpXsLJCz",
+          "freeze_authority": "BB78M8HXrZBv6NC2MbZZ3mLzMobrH4GFdxk7cpXsLJCz"
+        }
+      },
+      {
+        "interface": "V1_NFT",
+        "id": "Hf3aNymnLyAb6bbFfmhadGfNLdwYrUX8Y1ocfRcWsAs4",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://6umzhrga54klmc4zfkboc4caxgw3mek6k6iigbvugs7zxuvdsreq.arweave.net/9RmTxMDvFLYLmSqC4XBAua22EV5XkIMGtDS_m9KjlEk",
+          "files": [
+            {
+              "uri": "https://ubetgbqacze6akh576lnfgg5gp4enqnnr7cwyzlhbfct2xf5athq.arweave.net/oEkzBgAWSeAo_f-W0pjdM_hGwa2PxWxlZwlFPVy9BM8",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://ubetgbqacze6akh576lnfgg5gp4enqnnr7cwyzlhbfct2xf5athq.arweave.net/oEkzBgAWSeAo_f-W0pjdM_hGwa2PxWxlZwlFPVy9BM8",
+              "mime": "image/jpg"
+            }
+          ],
+          "metadata": {
+            "attributes": [
+              {
+                "value": "Jupiter Space Catdets",
+                "trait_type": "Issued by"
+              },
+              {
+                "value": "#3/51",
+                "trait_type": "Metaplex Edition"
+              },
+              {
+                "value": "Yes",
+                "trait_type": "Verified"
+              },
+              {
+                "value": "jupidrop.space",
+                "trait_type": "URL"
+              }
+            ],
+            "description": "",
+            "json_name": "$JUP Space Catdets 2024",
+            "name": "Jupiter Space Catdets 2024",
+            "symbol": "JSC",
+            "token_standard": "NonFungible"
+          },
+          "links": {
+            "external_url": "https://jupidrop.space/",
+            "image": "https://ubetgbqacze6akh576lnfgg5gp4enqnnr7cwyzlhbfct2xf5athq.arweave.net/oEkzBgAWSeAo_f-W0pjdM_hGwa2PxWxlZwlFPVy9BM8"
+          },
+          "category": "GET FREE 1200 $JUP"
+        },
+        "authorities": [
+          {
+            "address": "Cz9sn2KkGxQauRNBEYGn1gBXJSoe3sMPFSkztpwNEsQw",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": true,
+          "data_hash": "EmkRvWr47f7r4ALHRZmAQmAzGcG2m1DMwx3RhWJe7dDk",
+          "creator_hash": "rUPbUxqvXeLoxTZcdCUbegsrd3YCHrZqLNcz3it5Aex",
+          "asset_hash": "BDxNScQofL9DjeFrWMQBbETdpGDRiMxncxZoux74mZoV",
+          "tree": "6Z3Ndk5vkVHWN3C3oYz4WUAthrE4ryuHieewq1souH2s",
+          "seq": 3508,
+          "leaf_id": 3505
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.05,
+          "basis_points": 500,
+          "primary_sale_happened": true,
+          "locked": false
+        },
+        "creators": [
+          {
+            "address": "7igbU6EsyjtqryUispbReSnbkZVXTDskQmsFPyh38u6E",
+            "share": 100,
+            "verified": false
+          }
+        ],
+        "ownership": {
+          "frozen": false,
+          "delegated": false,
+          "delegate": null,
+          "ownership_model": "single",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": {
+          "print_max_supply": 0,
+          "print_current_supply": 0,
+          "edition_nonce": null
+        },
+        "mutable": true,
+        "burnt": false
+      },
+      {
+        "interface": "V1_NFT",
+        "id": "HS5c7FQaZvyRMDaWnBQ1CSqG8rmXqtJod2sKTkmyQYry",
+        "content": {
+          "$schema": "https://schema.metaplex.com/nft1.0.json",
+          "json_uri": "https://rgn2h6m5fkcyp4qcyi5lz3oj3k5nmlwgrkgao4bunlhsor7e465q.arweave.net/iZuj-Z0qhYfyAsI6vO3J2rrWLsaKjAdwNGrPJ0fk57s",
+          "files": [
+            {
+              "uri": "https://bafybeigbcal7fql27dbjaseih533b6tvprmhasacr65z4xahjwsv2baozi.ipfs.nftstorage.link/0.gif?ext=gif",
+              "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://bafybeigbcal7fql27dbjaseih533b6tvprmhasacr65z4xahjwsv2baozi.ipfs.nftstorage.link/0.gif?ext=gif",
+              "mime": "image/gif"
+            },
+            {
+              "uri": "https://bafybeigbcal7fql27dbjaseih533b6tvprmhasacr65z4xahjwsv2baozi.ipfs.nftstorage.link/0.mp4?ext=mp4",
+              "mime": "video/mp4"
+            },
+            {
+              "uri": "https://bafybeigbcal7fql27dbjaseih533b6tvprmhasacr65z4xahjwsv2baozi.ipfs.nftstorage.link/0.mp4",
+              "mime": "video/mp4"
+            }
+          ],
+          "metadata": {
+            "attributes": [],
+            "description": "Y\u043eu'r\u0435 \u0435ligibl\u0435 to cl\u0430im 1000 m\u0430gic diam\u043ends.",
+            "json_name": "Magic Mint #880",
+            "name": "M\u0430gic #265",
+            "symbol": "DWNO",
+            "token_standard": "NonFungible"
+          },
+          "links": {
+            "external_url": "https://www.edenrewards.online/",
+            "image": "https://bafybeigbcal7fql27dbjaseih533b6tvprmhasacr65z4xahjwsv2baozi.ipfs.nftstorage.link/0.gif?ext=gif",
+            "animation_url": "https://bafybeigbcal7fql27dbjaseih533b6tvprmhasacr65z4xahjwsv2baozi.ipfs.nftstorage.link/0.mp4"
+          }
+        },
+        "authorities": [
+          {
+            "address": "AAKNX9xNjxSRCe36Ei93UzU4FrwRKhtAdk7P7M3S1zBa",
+            "scopes": [
+              "full"
+            ]
+          }
+        ],
+        "compression": {
+          "eligible": false,
+          "compressed": true,
+          "data_hash": "nRfUw3XHxvEttCKjPnNxq3CEJxe1e4EBJyZcpp6Msk1",
+          "creator_hash": "8abW3rC949BRi9XP8uwibDfADmaXQShHNAR3R1o9xCnT",
+          "asset_hash": "9ToeKkMN4RtTWym6VE4JW28BoeGtMJ8gGTrqN6uUUn2T",
+          "tree": "4ne7pmQJWmcBgFPp2o2h3r2U79SQ5Uu4kepGPH67dzM2",
+          "seq": 632,
+          "leaf_id": 628
+        },
+        "grouping": [],
+        "royalty": {
+          "royalty_model": "creators",
+          "target": null,
+          "percent": 0.05,
+          "basis_points": 500,
+          "primary_sale_happened": true,
+          "locked": false
+        },
+        "creators": [
+          {
+            "address": "9FPeVYsEfPANqyic3cfJAeQHM33kcVbkotMaqXuqBNk",
+            "share": 100,
+            "verified": false
+          }
+        ],
+        "ownership": {
+          "frozen": false,
+          "delegated": true,
+          "delegate": "C7FJv22YkMca619ZS6qaYctC79YknGdaUBszok9AeQjA",
+          "ownership_model": "single",
+          "owner": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+        },
+        "supply": {
+          "print_max_supply": 0,
+          "print_current_supply": 0,
+          "edition_nonce": null
+        },
+        "mutable": true,
+        "burnt": false
+      }
+    ],
+    "nativeBalance": {
+      "lamports": 72027437245,
+      "price_per_sol": 70.3983154296875,
+      "total_price": 5070.610246765532
+    }
+  },
+  "id": "home"
+}

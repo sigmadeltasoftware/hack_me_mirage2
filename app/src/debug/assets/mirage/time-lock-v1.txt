@@ -1,0 +1,20 @@
+HackMeMirage public offline challenge, format MRGTML01
+
+The prize group is "prize" and its entry name is "keypair". All text in this
+format is UTF-8. File paths below are relative to the Android assets directory.
+
+Read mirage/groups/prize/work.mtl. Its 396 bytes are the eight ASCII bytes
+MRGTML01, a four-byte unsigned big-endian work count T, and a 384-byte
+unsigned big-endian modulus N. Starting with x = 2, repeat x = x*x mod N
+exactly T times. Encode the final x as 384 unsigned big-endian bytes,
+left-padded with zeroes.
+
+To derive the AES-256 key, concatenate UTF-8("Mirage/time-lock/v1"), one zero
+byte, UTF-8("prize"), one zero byte, the original 396 header bytes, and the
+384-byte final x. Hash that sequence with SHA-256.
+
+Read mirage/groups/prize/keypair.mgs. The first 12 bytes are the GCM nonce.
+The rest is ciphertext followed by its 16-byte tag. The authenticated data is
+UTF-8("Mirage/operation-string/v1"), one zero byte, UTF-8("prize"), one zero
+byte, and UTF-8("keypair"). Successful authenticated decryption yields the
+configured UTF-8 prize.

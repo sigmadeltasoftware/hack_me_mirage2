@@ -1,0 +1,4 @@
+# Copy these two lines into ~/.gradle/gradle.properties and fill them in.
+# Do not put real values in the project gradle.properties: it is tracked by git.
+solWalletAddress=<your wallet address>
+heliusApiKey=<your Helius API key>
