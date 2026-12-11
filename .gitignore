@@ -1,0 +1,13 @@
+# Local wallet and signing inputs
+.secrets/
+release.gradle.properties
+wallet-keypair.json
+wallet-pkcs8.pem
+apk-signing-password
+*.p12
+**/enrollment/release-key
+**/enrollment/setup-code
+**/enrollment/tls-password
+keystore.properties
+*.jks
+*.keystore
