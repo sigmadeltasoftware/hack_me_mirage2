@@ -7,6 +7,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.assertHasClickAction
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.text.TextLayoutResult
@@ -48,6 +49,20 @@ class HomeScreenTest {
     private fun content(vararg holdings: Holding) =
         HomeUiState.Content(Portfolio.of(holdings.toList()), Instant.now(), isRefreshing = false, transientError = null)
 
+    @Test fun publicWalletIsCopyableBeforeFirstBalance() {
+        rule.setContent {
+            SolWalletTheme { WalletPreview(address) { WalletLoading() } }
+        }
+        rule.onNodeWithText(address).assertIsDisplayed().assertHasClickAction()
+        rule.onNodeWithText("UPDATED").assertDoesNotExist()
+        rule.onNodeWithText("PRICES").assertDoesNotExist()
+    }
+
+    @Test fun addressRemainsAvailableWhileLoading() {
+        show(HomeUiState.Loading)
+        rule.onNodeWithText(address).assertIsDisplayed().assertHasClickAction()
+    }
+
     @Test fun contentShowsTotalAndUnpricedNote() {
         show(content(sol, jup, bonk))
         rule.onNodeWithText("$12.50").assertIsDisplayed()
@@ -67,6 +82,7 @@ class HomeScreenTest {
     @Test fun retryableErrorShowsRetry() {
         var refreshed = 0
         show(HomeUiState.Error(WalletError.Network)) { refreshed++ }
+        rule.onNodeWithText(address).assertIsDisplayed().assertHasClickAction()
         rule.onNodeWithText("No connection").assertIsDisplayed()
         rule.onNodeWithText("Retry").performClick()
         assertEquals(1, refreshed)

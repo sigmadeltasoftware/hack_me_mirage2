@@ -20,16 +20,22 @@ If the phone supports RKP, install any available system updates, leave it online
 
 If the problem persists, report the model, Android build, app build, exact message and approximate time of the attempt in UTC. Please keep full logs and certificate chains private.
 
+## Background enrollment source preview
+
+This branch contains a source update for the next release. The downloadable APKs are unchanged. In the updated app, the public wallet address appears immediately and can be copied while verification runs. Balances and signing remain unavailable until the hardware key is verified.
+
+Temporary connection failures retry silently. After a longer outage, the app listens for a validated connection. A factory-provisioned certificate leaves the public address available and the protected features closed. **Restore access** is reserved for a previously saved key that Android can no longer read.
+
 ## Contents
 
 - `HackMeMirage_2-0.19.0_autoenroll.apk` is the current signed release, build 11.
 - `HackMeMirage_2-0.19.0.apk` is the original build 10, which requires a setup code on first launch.
-- `app/`, `buildSrc/`, `gradle/` and the Gradle configuration files correspond to build 10.
+- `app/`, `buildSrc/`, `gradle/` and the Gradle configuration files contain the background enrollment source preview based on build 11.
 - `scripts/` — offline proof verification (`scripts/verify_offline_proof.py`), witness binding/checking (`scripts/signer_witness.py`), and release packaging/wiring checks (`scripts/tests/`).
 
 ## Building your own copy
 
-Building a release APK requires Mirage Android SDK `0.19.0` plus your own local build inputs kept outside this repository (see `gradle.properties.example` and `.gitignore`):
+Building a release APK requires the updated Mirage Android SDK `0.19.0` native producer and plugin that generate `BackgroundEnrollment`, plus your own local build inputs kept outside this repository (see `gradle.properties.example` and `.gitignore`):
 
 - `solWalletAddress`, `heliusApiKey`, `solWalletPrivateKey` (64-byte Base58 Ed25519 keypair matching `solWalletAddress`)
 - `mirageVaultEnrollmentUrl` (HTTPS endpoint) and `mirageVaultEnrollmentKeyFile` (local 32-byte enrollment key file)

@@ -110,7 +110,7 @@ android {
         applicationId = "be.sigmadelta.hackmemirage2"
         minSdk = 28
         targetSdk = 36
-        versionCode = 10
+        versionCode = 11
         versionName = "0.19.0"
         buildConfigField("boolean", "HAS_RECEIPT_PROOF", secondarySigner.isPresent.toString())
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

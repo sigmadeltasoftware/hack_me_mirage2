@@ -57,13 +57,21 @@ def check():
 def check_enrollment():
     package = "java/be/sigmadelta/solwallet"
     activity = (ROOT / "app/src/main" / package / "MainActivity.kt").read_text()
-    assert re.search(r"WalletSetup \{\s+val state by viewModel\.state", activity), "wallet opened before key setup"
     setup = (ROOT / "app/src/release" / package / "WalletSetup.kt").read_text()
-    assert "if (state == SetupState.Ready) {\n        content()" in setup
-    assert "withContext(Dispatchers.IO)" in setup
-    assert "VaultEnrollment.ensure(context, authority)" in setup
-    assert "VaultEnrollment.reEnroll(context, authority)" in setup
+    assert "BackgroundEnrollment.start(" in setup, "release must start the SDK worker automatically"
+    assert re.search(r"WalletSetup\(app.walletAddress\) \{\s+val state by viewModel\.state", activity), "protected model must wait for verification"
+    assert "proofAction =" in activity.split("WalletSetup(app.walletAddress) {", 1)[1]
+    assert "if (state == State.READY) {\n        content()" in setup and setup.count("content()") == 1
+    assert "WalletPreview(address" in setup and "Setting up your wallet" not in setup
+    assert "val ticket by lazy { fetchTicket(endpoint) }" in setup, "offline launches must skip ticket requests"
+    assert "VaultEnrollment.https(endpoint) { ticket }" in setup
+    assert "Setup code" not in setup and "TextField" not in setup
+    assert "State.UNSUPPORTED" in setup and "State.RECOVERY_REQUIRED" in setup
     assert "rememberSaveable" not in setup
+    assert "session.close()" in setup
+    manifest = (ROOT / "app/src/release/AndroidManifest.xml").read_text()
+    assert "android.permission.ACCESS_NETWORK_STATE" in manifest, "reconnect notifications need network state"
+    assert "State.WAITING_FOR_NETWORK" in setup and "enrollment::retry" in setup
     debug = (ROOT / "app/src/debug" / package / "WalletSetup.kt").read_text()
     assert "content()" in debug and "VaultEnrollment" not in debug
     build = (ROOT / "app/build.gradle.kts").read_text()

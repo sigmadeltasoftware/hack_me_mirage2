@@ -48,7 +48,7 @@ class MainActivity : ComponentActivity() {
                         Modifier.weight(1f).fillMaxWidth()
                             .consumeWindowInsets(WindowInsets.safeDrawing.only(WindowInsetsSides.Top)),
                     ) {
-                        WalletSetup {
+                        WalletSetup(app.walletAddress) {
                             val state by viewModel.state.collectAsStateWithLifecycle()
                             HomeScreen(
                                 state = state,

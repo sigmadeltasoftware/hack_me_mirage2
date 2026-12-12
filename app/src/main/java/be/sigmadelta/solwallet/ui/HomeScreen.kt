@@ -146,12 +146,8 @@ fun HomeScreen(
     ) { padding ->
         Box(Modifier.fillMaxSize().padding(padding)) {
             when (state) {
-                HomeUiState.Loading -> CircularProgressIndicator(Modifier.align(Alignment.Center), color = Film.Acid)
-                is HomeUiState.Error -> ErrorCard(
-                    state.error,
-                    onRefresh,
-                    Modifier.align(Alignment.Center).verticalScroll(rememberScrollState()),
-                )
+                HomeUiState.Loading -> WalletPreview(address) { WalletLoading() }
+                is HomeUiState.Error -> WalletPreview(address) { ErrorCard(state.error, onRefresh) }
                 is HomeUiState.Content -> {
                     val pull = rememberPullToRefreshState()
                     PullToRefreshBox(
@@ -197,6 +193,26 @@ internal fun ChallengeHeading() {
         )
         HorizontalDivider(color = Mrg.Brass.copy(alpha = 0.55f))
     }
+}
+
+@Composable
+internal fun WalletPreview(address: String, content: @Composable () -> Unit) {
+    Column(
+        Modifier.fillMaxSize()
+            .background(Film.Black)
+            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
+            .verticalScroll(rememberScrollState()),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Receipt(address, null, Modifier.padding(horizontal = Gutter, vertical = 20.dp))
+        content()
+        Footer()
+    }
+}
+
+@Composable
+internal fun WalletLoading() {
+    CircularProgressIndicator(Modifier.padding(16.dp).size(28.dp), color = Film.Acid)
 }
 
 @Composable
@@ -272,7 +288,7 @@ private fun TotalBar(text: String) {
 }
 
 @Composable
-private fun Receipt(address: String, lastUpdated: Instant, modifier: Modifier = Modifier) {
+private fun Receipt(address: String, lastUpdated: Instant?, modifier: Modifier = Modifier) {
     val clipboard = LocalClipboard.current
     val scope = rememberCoroutineScope()
     Column(
@@ -296,8 +312,12 @@ private fun Receipt(address: String, lastUpdated: Instant, modifier: Modifier = 
                 .padding(vertical = 2.dp),
         )
         Spacer(Modifier.height(8.dp))
-        ReceiptRow("UPDATED", TimeOfDay.format(lastUpdated.atZone(ZoneId.systemDefault())))
-        ReceiptRow("PRICES", "HELIUS (USDC)")
+        if (lastUpdated == null) {
+            Text("Tap the address to copy", color = Film.Dim, fontSize = 13.sp)
+        } else {
+            ReceiptRow("UPDATED", TimeOfDay.format(lastUpdated.atZone(ZoneId.systemDefault())))
+            ReceiptRow("PRICES", "HELIUS (USDC)")
+        }
     }
 }
 
